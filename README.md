@@ -1,0 +1,3 @@
+# PromAnomaly
+
+Initial project scaffold.
